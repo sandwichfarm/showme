@@ -4,11 +4,11 @@ This document explains how the `showme` crate is structured, how to embed it in 
 
 ## 1. Getting started
 
-Add the crate to a Cargo project directly from the local checkout:
+Add the crate to a Cargo project:
 
 ```toml
 [dependencies]
-showme = { path = "../showme", features = ["kitty", "iterm2"] }
+showme = { version = "0.2", features = ["kitty", "iterm2"] }
 clap = "4" # Needed by the Cli::parse() example.
 # Or from git:
 # showme = { git = "https://github.com/sandwichfarm/showme", features = ["kitty", "iterm2"] }

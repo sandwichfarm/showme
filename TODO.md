@@ -253,3 +253,10 @@ not a claim that all named terminals were visually tested. The `paste` warning
 and retained FIGlet version have explicit dispositions. A new package version,
 release tag, crate publishing, public release, and merging the draft PR are
 maintainer release actions; none was performed as part of maintenance validation.
+
+## Dependency follow-up — 2026-12-22 (0.2.0)
+
+- FIGlet moved from 0.1.5 to 0.2.0, which adds no dependencies and is still
+  ZIP-free. The 1.0.0 rejection above stands.
+- `chrono` (RUSTSEC-2026-0543, unmaintained, through pdfium-render) now has a
+  recorded disposition alongside `paste`.
