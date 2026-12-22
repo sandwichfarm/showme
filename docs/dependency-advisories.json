@@ -4,5 +4,11 @@
     "owner": "showme maintainers",
     "disposition": "Unmaintained build-time token-pasting dependency in the image/EXR SIMD chain. No vulnerability is reported for this warning. Keep it visible and migrate when the upstream image/EXR stack replaces it; reassess on each dependency update.",
     "source": "https://rustsec.org/advisories/RUSTSEC-2024-0436.html"
+  },
+  "RUSTSEC-2026-0543": {
+    "package": "chrono",
+    "owner": "showme maintainers",
+    "disposition": "Unmaintained required dependency of pdfium-render, which uses it for PDF annotation and metadata dates; showme does not call those APIs. No vulnerability is reported for this warning and no patched version exists. Keep it visible and migrate when pdfium-render replaces it; reassess on each dependency update.",
+    "source": "https://rustsec.org/advisories/RUSTSEC-2026-0543.html"
   }
 }
