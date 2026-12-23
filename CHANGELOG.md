@@ -5,8 +5,7 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
-These maintenance changes follow the published 0.1.1 crate. The manifest still
-contains that version; select a new version before tagging the next release.
+## [0.2.0] - 2026-12-22
 
 ### Added
 
@@ -22,7 +21,10 @@ contains that version; select a new version before tagging the next release.
 - Updated compatible dependencies and reviewed terminal/media APIs. Replaced
   `atty` with the standard library and removed unused direct dependencies.
 - Upgraded the SVG/font stack, FFmpeg wrapper, PDFium bindings, and static Sixel
-  binding. Retained ZIP-free FIGlet 0.1.5 because 1.0.0 introduces vulnerable ZIP.
+  binding. Updated FIGlet to 0.2.0, which is still ZIP-free; 1.0.0 introduces
+  vulnerable ZIP.
+- Updated resvg/usvg to 0.49, ffmpeg-next to 9.1, pdfium-render to 0.9.5, and
+  other compatible dependencies.
 - Declared Rust 1.92 minimum; pinned development formatting/linting to 1.98.1.
 - Decode/render inputs in order, release media between inputs, and stop bounded
   previews during decoding. Added byte, dimension, frame, page, and retained-data
@@ -30,6 +32,11 @@ contains that version; select a new version before tagging the next release.
 - Build/release workflows share native setup and artifact generation. Tagged
   releases require version agreement, verification, runtime checks, and successful
   publishing. An existing crate is accepted only when its packaged files match.
+
+### Security
+
+- Updated transitive tokio (RUSTSEC-2026-0384) and rustix (RUSTSEC-2026-0486),
+  and replaced yanked lockfile entries.
 
 ### Fixed
 

@@ -275,16 +275,16 @@ pub fn load_image(path: &Path, mode: RotationMode, auto_crop: bool, crop_border:
 
 Releases are automated via GitHub Actions:
 
-Version 0.1.1 is already published on crates.io. Select a new version for these
-maintenance changes; retrying an existing version succeeds only when all
-packaged files match the registry archive (apart from VCS provenance).
+Select a version that is not yet published on crates.io. Retrying an existing
+version succeeds only when all packaged files match the registry archive (apart
+from VCS provenance).
 
 1. Update `CHANGELOG.md` with release notes
-2. Update version in `Cargo.toml`
+2. Update version in `Cargo.toml` and refresh `Cargo.lock` with `cargo check`
 3. Create and push a git tag:
    ```bash
-   git tag -a v0.2.0 -m "Release v0.2.0"
-   git push upstream v0.2.0
+   git tag -a vX.Y.Z -m "Release vX.Y.Z"
+   git push upstream vX.Y.Z
    ```
 4. GitHub Actions will:
    - Check tag/version agreement and verify the tagged commit

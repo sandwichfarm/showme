@@ -116,7 +116,7 @@ jobs:
         env:
           HOMEBREW_NO_AUTO_UPDATE: '1'
           HOMEBREW_NO_INSTALL_CLEANUP: '1'
-        run: brew install ffmpeg
+        run: bash scripts/install_macos_packages.sh ffmpeg
       # No Rust installation, Cargo target cache, or development-library setup.
       - name: Real image, PDF, and supported video previews
         env:

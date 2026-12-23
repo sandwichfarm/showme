@@ -53,7 +53,7 @@ runs:
           packages+=(autoconf automake libtool)
         fi
         if (( ${#packages[@]} )); then
-          brew install "${packages[@]}"
+          bash scripts/install_macos_packages.sh "${packages[@]}"
         fi
     - name: PDFium runtime
       shell: bash

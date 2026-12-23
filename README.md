@@ -212,12 +212,12 @@ the limits fail with an explicit error.
 
 ### Adding the Dependency
 
-These examples describe the current checkout's API. Add the local checkout to
-your `Cargo.toml` (`clap` is needed by examples that call `Cli::parse()`):
+Add the crate to your `Cargo.toml` (`clap` is needed by examples that call
+`Cli::parse()`):
 
 ```toml
 [dependencies]
-showme = { path = "../showme" }
+showme = "0.2"
 clap = "4"
 ```
 
